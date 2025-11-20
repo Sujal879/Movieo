@@ -1,0 +1,26 @@
+.movies-container {
+    padding: 40px;
+  }
+  
+  /* SEARCH BAR */
+  .search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    margin: auto;
+  }
+  
+  .search-box input {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+  }
+  
+  /* MOVIE GRID */
+  .movie-grid {
+    margin-top: 40px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+  
